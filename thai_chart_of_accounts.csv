@@ -1,0 +1,19 @@
+id,code_prefix_start,code_prefix_end,name,chart_template_id:id
+chart_account_1,10000,19999,สินทรัพย์ (Assets),l10n_th.chart_template_thailand
+chart_account_2,11000,11999,สินทรัพย์หมุนเวียน (Current Assets),l10n_th.chart_template_thailand
+chart_account_3,12000,12999,ลูกหนี้ (Receivables),l10n_th.chart_template_thailand
+chart_account_4,15000,15999,สินค้าคงเหลือ (Inventory),l10n_th.chart_template_thailand
+chart_account_5,16000,16999,สินทรัพย์ถาวร (Fixed Assets),l10n_th.chart_template_thailand
+chart_account_6,20000,29999,หนี้สิน (Liabilities),l10n_th.chart_template_thailand
+chart_account_7,21000,21999,เจ้าหนี้ (Payables),l10n_th.chart_template_thailand
+chart_account_8,22000,22999,ภาษีขาย (Output VAT),l10n_th.chart_template_thailand
+chart_account_9,23000,23999,ภาษีซื้อ (Input VAT),l10n_th.chart_template_thailand
+chart_account_10,30000,39999,ส่วนของผู้ถือหุ้น (Equity),l10n_th.chart_template_thailand
+chart_account_11,31000,31999,ทุนจดทะเบียน (Share Capital),l10n_th.chart_template_thailand
+chart_account_12,40000,49999,รายได้ (Revenue),l10n_th.chart_template_thailand
+chart_account_13,41000,41999,รายได้จากการขาย (Sales Revenue),l10n_th.chart_template_thailand
+chart_account_14,42000,42999,รายได้จากการให้บริการ (Service Revenue),l10n_th.chart_template_thailand
+chart_account_15,50000,59999,ค่าใช้จ่าย (Expenses),l10n_th.chart_template_thailand
+chart_account_16,51000,51999,ต้นทุนขาย (Cost of Goods Sold),l10n_th.chart_template_thailand
+chart_account_17,52000,52999,ค่าใช้จ่ายในการขาย (Selling Expenses),l10n_th.chart_template_thailand
+chart_account_18,53000,53999,ค่าใช้จ่ายในการบริหาร (Administrative Expenses),l10n_th.chart_template_thailand

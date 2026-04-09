@@ -1,0 +1,49 @@
+version: '3.8'
+
+services:
+  db:
+    image: docker.io/library/postgres:16-alpine
+    container_name: odoo18-db
+    environment:
+      - POSTGRES_DB=postgres
+      - POSTGRES_PASSWORD=odoo
+      - POSTGRES_USER=odoo
+      - PGDATA=/var/lib/postgresql/data/pgdata
+    volumes:
+      - odoo18-db-data:/var/lib/postgresql/data/pgdata
+    ports:
+      - "5432:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U odoo -d postgres"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  odoo:
+    image: docker.io/odoo:18.0
+    container_name: odoo18-app
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      - HOST=db
+      - USER=odoo
+      - PASSWORD=odoo
+      - DATABASE=odoo-thai-accounting
+    volumes:
+      - odoo18-app-data:/var/lib/odoo
+      - ./config:/etc/odoo
+      - ./addons:/mnt/extra-addons
+    ports:
+      - "8069:8069"
+      - "8072:8072"
+    command: >
+      odoo
+      --database=odoo-thai-accounting
+      --init=base,account,account_accountant,l10n_th
+      --load-language=th_TH
+      --language=th_TH
+
+volumes:
+  odoo18-db-data:
+  odoo18-app-data:
